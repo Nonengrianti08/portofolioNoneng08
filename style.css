@@ -1,0 +1,565 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/*NAVBAR*/
+.navbar {
+    padding: 15px 0;
+    background-color: #171717 !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    color: white !important;
+}
+
+.nav-link {
+    margin-left: 12px;
+    color: white !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #60a5fa !important;
+}
+
+/*HOME SECTION*/
+#home {
+    background: linear-gradient(
+        120deg,
+        #171717,
+        #172554,
+        #1e3a8a
+    );
+    padding: 100px 30px;
+    min-height: 550px;
+    color: white;
+    text-align: center;
+}
+
+#home .greeting {
+    color: #60a5fa;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+#home h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#home h2 {
+    color: #93c5fd;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    color: #e5e7eb;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#home img {
+    width: 200px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid #2563eb;
+    margin: 25px auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* TOMBOL HOME */
+.home-buttons {
+    margin: 25px 0;
+}
+
+.home-buttons .button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.home-buttons .button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+.home-buttons .button-outline {
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+/*SKILLS SECTION*/
+#features {
+    padding: 80px 20px;
+    background-color: #f1f5f9;
+}
+
+#features h2 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#features h5 {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+#features .card {
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.feature-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 10px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-card .icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #1d4ed8;
+    font-size: 21px;
+}
+
+/*ABOUT SECTION*/
+#about {
+    padding: 80px 20px;
+    background-color: #ffffff;
+}
+
+#about h2 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#about p {
+    max-width: 800px;
+    margin: 15px auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444444;
+}
+
+.about-text {
+    margin-top: 30px;
+}
+
+#about .btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+#about .btn:hover {
+    background-color: #172554;
+}
+
+/*MY PROJECTS*/
+#skills {
+    padding: 80px 20px;
+    background-color: #f1f5f9;
+}
+
+#skills h2 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#skills .section-title {
+    color: #2563eb;
+    margin-bottom: 40px;
+}
+
+#skills .card {
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#skills .card:hover {
+    transform: translateY(-7px);
+}
+
+#skills .card-body {
+    padding: 20px;
+}
+
+#skills .card h5 {
+    color: #1d4ed8;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#skills .card p {
+    line-height: 1.7;
+    color: #555555;
+}
+
+/* KHUSUS FOTO PROJECT */
+#skills [class="class=project-card"] {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+}
+
+#skills [class="class=project-card"] img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+
+#skills .col-md-4{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 25px;
+}
+
+/*TESTIMONIAL*/
+#testimonial {
+    padding: 80px 20px;
+    background-color: #ffffff;
+}
+
+#testimonial h2 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#testimonial .card {
+    max-width: 800px;
+    margin: auto;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+#testimonial h3 {
+    color: #1d4ed8;
+    margin-bottom: 15px;
+}
+
+#testimonial p {
+    color: #555555;
+    line-height: 1.8;
+}
+
+.testimonial-card {
+    margin-top: 30px;
+}
+
+/*CONTACT SECTION*/
+#contact {
+    padding: 80px 20px;
+    background: linear-gradient(
+        120deg,
+        #3778b4,
+        #3778b4
+    );
+    color: white;
+    text-align: center;
+}
+
+#contact h2 {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#contact p {
+    color: #e5e7eb;
+    line-height: 1.8;
+}
+
+#contact .card {
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    color: #333333;
+    margin: 15px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+#contact .card h5 {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+#contact .card p {
+    color: #333333;
+}
+
+#contact .copyright {
+    margin-top: 35px;
+    color: white;
+}
+/*TAMPILAN HP*/
+@media (max-width: 768px) {
+
+    #home {
+        padding: 80px 20px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    #home img {
+        width: 170px;
+        height: 190px;
+    }
+
+    #features,
+    #about,
+    #skills,
+    #testimonial,
+    #contatc {
+        padding: 55px 15px;
+    }
+
+    #skills [class="class=project-card"] img {
+        width: 75%;
+        height: 130px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .home-buttons .button {
+        margin: 5px;
+    }
+
+   
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+    #home {
+        text-align: center;
+    }
+
+    #home > div {
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media (min-width: 769px) {
+    #home .home-container {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+    #home .home-text {
+        width: 60% !important;
+        flex: 1 !important;
+    }
+
+    #home .home-image {
+        width: 35% !important;
+        flex: 0 0 280px !important;
+    }
+
+    #home .home-image img {
+        width: 250px !important;
+        height: 300px !important;
+        object-fit: cover;
+    }
+}
+
+/* POSISI FOTO PROFIL HOME */
+#home .home-container {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+#home .home-text {
+    flex: 1;
+    text-align: left;
+}
+
+#home .home-image {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+#home .home-image img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+    #home .home-container {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    #home .home-text {
+        text-align: center;
+    }
+
+    #home .home-image {
+        flex: none;
+    }
+}
+}
+
+/* HOME PORTOFOLIO */
+#home {
+    background: linear-gradient(135deg, #071b36, #1261a0);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#home .home-container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+#home .home-text {
+    width: 100%;
+    text-align: center !important;
+}
+
+#home .home-image {
+    width: 100%;
+    text-align: center;
+}
+
+#home .home-image img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: auto;
+}
+
+#home .home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+/* MEMPERBAIKI POSISI HOME */
+#home .home-container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#home .home-text {
+    width: 100% !important;
+    text-align: center !important;
+}
+
+#home .home-image {
+    width: 100% !important;
+    text-align: center !important;
+}
+
+#home .home-image img {
+    display: block !important;
+    width: 220px !important;
+    height: 260px !important;
+    object-fit: cover;
+    margin: 25px auto 0 !important;
+}
+
+#home .home-buttons {
+    display: flex !important;
+    justify-content: center !important;
+}
+
+/* FOOTER */
+footer {
+    background: #1e3a8a !important;
+    background-color: #1e3a8a !important;
+    color: #241044 !important;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer h5 {
+    color: hwb(264 89% 9%) !important;
+}
+
+footer p {
+    color: white!important;
+}
