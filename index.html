@@ -10,6 +10,32 @@
 
     <!-- CSS INTERNAL -->
     <style>
+.about-section {
+    background-color: #f1f5f9;
+    color: #222;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.about-section h2 {
+    font-weight: bold;
+}
+
+.about-section h4 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.about-img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.about-section p {
+    line-height: 1.7;
+}
         * {
             margin: 0;
             padding: 0;
@@ -527,36 +553,46 @@
     </section>
 
     <!-- ABOUT SECTION -->
-    <section id="about">
-        <div class="container text-center">
+    <section id="about" class="about-section py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
             <h2>About Me</h2>
-
-            <p>
-                Perkenalkan, saya Noneng Rianti.
-                Saya merupakan Mahasiswa Teknik Informatika.
-            </p>
-
-            <div class="about-text">
-                <h2>Tentang Saya</h2>
-
-                <p>
-                    Saya membuat website portofolio ini sebagai tempat
-                    untuk memperkenalkan diri dan menampilkan beberapa
-                    hasil pekerjaan yang pernah saya buat selama mengikuti
-                    perkuliahan.
-                </p>
-
-                <p>
-                    Saya masih dalam tahap belajar, sehingga masih banyak
-                    hal yang ingin saya pelajari, terutama tentang pembuatan
-                    website dan teknologi. Saya harap melalui proyek-proyek
-                    yang saya kerjakan, kemampuan saya bisa semakin berkembang.
-                </p>
-
-                <a href="#contact" class="btn">Hubungi Saya</a>
-            </div>
+            <p>Learn more about me</p>
         </div>
-    </section>
+
+        <div class="row align-items-center">
+
+            <!-- Foto Profil -->
+            <div class="col-md-4 text-center mb-4">
+                <img src="./gambar/profil.png"
+                     class="about-img img-fluid"
+                     alt="Foto Profil">
+            </div>
+
+            <!-- Informasi Diri -->
+            <div class="col-md-8">
+                <h4>Noneng Rianti</h4>
+
+                <p>
+                    Halo! Saya Noneng Rianti, saya merupakan mahasiswa SI Informatika di Universitas Perjuangan Tasikmalaya. Saya memiliki ketertarikan 
+                    dengan bidang teknologi informasi dan ingin terus mengembangkan kemampuan saya melalui pembelajaran maupun pengerjaan proyek.
+                </p>
+
+                <div class="row mt-4">
+                    <div class="col-sm-6">
+                        <p><strong>Nama:</strong> Noneng Rianti</p>
+                        <p><strong>Pendidikan:</strong> Mahasiswa</p>
+                        <p><strong>Jurusan:</strong> Teknik Informatika</p>
+                        <p><strong>Kampus:</strong> Universitas Perjuangan Tasikmalaya</p>
+                        <p><strong>Email:</strong> riantinoneng880@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
 
     <!-- PROJECTS SECTION -->
     <section id="portfolio">
@@ -657,13 +693,6 @@
                     <div class="card p-3">
                         <h5>Email</h5>
                         <p>Email: riantinoneng880@gmail.com</p>
-                        <h5>Nama</h5>
-                        <p>Nama: Noneng Rianti</p>
-                    </div>
-                </div>
-
-                <div class="col-md-4 mb-3">
-                    <div class="card p-3">
                         <h5>Instagram</h5>
                         <p>Noneng Rianti 08</p>
                     </div>
